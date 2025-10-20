@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>baranndesigner - Grafik Tasarım</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="icon" type="image/png" href="images/favicon3.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+  /* Sayfa yüklenmeden önce görünmesin */
+  body {
+    opacity: 0;
+    transition: opacity 1s ease-out;
+    background-color: #0a0a0a; /* sitenin arka plan rengi */
+  }
+
+  /* Yüklenince görünür hale gelir */
+  body.fade-ready {
+    opacity: 1;
+  }
+</style>
+</head>
+<body>
+<script>
+  window.addEventListener('load', () => {
+    document.body.classList.add('fade-ready');
+  });
+</script>
+
+<!-- Logo Header -->
+<header>
+  <!-- Dil bayrakları -->
+  <div class="lang-switcher">
+    <img src="https://flagcdn.com/24x18/tr.png" alt="English" id="flag-tr" class="lang-flag">
+    <img src="https://flagcdn.com/24x18/gb.png" alt="Türkçe" id="flag-en" class="lang-flag" style="display:none;">
+  </div>
+
+  <div class="logo-container">
+    <div class="logo-glow"></div>
+    <img src="images/logo.png" alt="baranndesigner Logo" class="main-logo">
+  </div>
+
+  <div class="social-icons">
+    <a href="https://www.behance.net/semiihbarann" target="_blank" class="social-icon">
+      <i class="fab fa-behance"></i>
+    </a>
+    <a href="https://www.instagram.com/baranndesigner/" target="_blank" class="social-icon">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://wa.me/5417934231" target="_blank" class="social-icon">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="https://discord.gg/aXNaH52WBR" target="_blank" class="social-icon">
+      <i class="fab fa-discord"></i>
+    </a>
+  </div>
+</header>
+
+<!-- Action Buttons -->
+<div class="action-buttons">
+  <a href="price.html" class="btn">Price List</a>
+  <a href="#works" class="btn">Works</a>
+  <a href="#references" class="btn">References</a>
+</div>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/5417934231" target="_blank" class="whatsapp-float">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Tema rengi yatay çubuk -->
+<div class="theme-bar"></div>
+
+<!-- Slogan ve Contact Now -->
+<div class="header-slogan">
+  <p class="slogan-text">
+  DESIGNING THE<br>
+  FUTURE OF YOUR BRAND
+</p>
+  <a href="#contact" class="contact-btn">Contact Now</a>
+</div>
+
+<!-- Hizmetler -->
+<section class="services" id="services">
+  <h2>SERVICES</h2>
+  <div class="theme-bar"></div>
+
+  <div class="services-list">
+    <div class="service-item">
+      <i class="fa-solid fa-pen-nib"></i>
+      <h3>Logo & Branding</h3>
+      <p>Unique and creative brand identities.</p>
+    </div>
+
+    <div class="service-item">
+      <i class="fa-solid fa-desktop"></i>
+      <h3>Web & UI Design</h3>
+      <p>Modern and user-friendly web interfaces.</p>
+    </div>
+
+    <div class="service-item">
+      <i class="fa-solid fa-palette"></i>
+      <h3>Illustration</h3>
+      <p>Custom, creative illustrations.</p>
+    </div>
+
+    <div class="service-item">
+      <i class="fa-brands fa-instagram"></i>
+      <h3>Social Media</h3>
+      <p>Content and visuals for social media marketing.</p>
+    </div>
+
+    <div class="service-item">
+      <i class="fa-solid fa-print"></i>
+      <h3>Print Design</h3>
+      <p>Business cards, brochures, and flyers.</p>
+    </div>
+
+    <div class="service-item">
+      <i class="fa-solid fa-gamepad"></i>
+      <h3>Game Assets</h3>
+      <p>Game assets unique custom designs.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const translations = {
+    en: {
+      "Fiyat Listesi": "Price List",
+      "Çalışmalar": "Works",
+      "Referanslar": "Referances",
+      "İletişime Geç": "Contact Now",
+      "HİZMETLER": "SERVICES",
+      "Adet": "Quantity",
+      "Fiyat": "Price",
+      "Kalite": "Quality",
+      "Popüler": "Popular",
+      "En Çok Satan": "Bestseller",
+      "İndirimli": "Discounted",
+      "Sosyal Medya": "Social Media",
+      "Web & UI Tasarım": "Web & UI Design",
+      "İllüstrasyon": "Illustration",
+      "Baskı Tasarımı": "Print Design",
+      "Oyun Öğeleri": "Game Assets",
+      "Logo & Markalaşma": "Logo & Branding",
+      "Özel, yaratıcı illüstrasyonlar.": "Custom, creative illustrations.",
+      "Modern ve kullanıcı dostu web arayüzleri.": "Modern and user-friendly web interfaces.",
+      "Benzersiz ve yaratıcı marka kimlikleri.": "Unique and creative brand identities.",
+      "Sosyal medya pazarlaması için içerik ve görseller.": "Content and visuals for social media marketing.",
+      "Kartvizitler, broşürler ve el ilanları.": "Business cards, brochures, and flyers.",
+      "Oyun öğeleri benzersiz özel tasarımlar.": "Game assets unique custom designs.",
+      "MARKANIZIN<br>GELECEĞİNİ TASARLIYORUZ": "DESIGNING THE<br>FUTURE OF YOUR BRAND",
+      "© 2025 baranndesigner. Tüm Hakları Saklıdır.": "© 2025 baranndesigner. All Rights Reserved."
+    },
+    tr: {
+      "Price List": "Fiyat Listesi",
+      "Works": "Çalışmalar",
+      "References": "Referanslar",
+      "Contact Now": "İletişime Geç",
+      "SERVICES": "HİZMETLER",
+      "Fiyat": "Fiyat",
+      "Kalite": "Kalite",
+      "Popüler": "Popüler",
+      "En Çok Satan": "En Çok Satan",
+      "İndirimli": "İndirimli",
+      "Social Media": "Sosyal Medya",
+      "Web & UI Design": "Web & UI Tasarım",
+      "Illustration": "İllüstrasyon",
+      "Print Design": "Baskı Tasarımı",
+      "Game Assets": "Oyun Öğeleri",
+      "Logo & Branding": "Logo & Markalaşma",
+      "Custom, creative illustrations.": "Özel, yaratıcı illüstrasyonlar.",
+      "Modern and user-friendly web interfaces.": "Modern ve kullanıcı dostu web arayüzleri.",
+      "Unique and creative brand identities.": "Benzersiz ve yaratıcı marka kimlikleri.",
+      "Content and visuals for social media marketing.": "Sosyal medya pazarlaması için içerik ve görseller.",
+      "Business cards, brochures, and flyers.": "Kartvizitler, broşürler ve el ilanları.",
+      "Game assets unique custom designs.": "Oyun öğeleri benzersiz özel tasarımlar.",
+      "DESIGNING THE<br>FUTURE OF YOUR BRAND": "MARKANIZIN<br>GELECEĞİNİ TASARLIYORUZ",
+      "© 2025 baranndesigner. All Rights Reserved.": "© 2025 baranndesigner. Tüm Hakları Saklıdır."
+    }
+  };
+
+  const flagEN = document.getElementById("flag-tr");
+  const flagTR = document.getElementById("flag-en");
+
+  let currentLang = localStorage.getItem("lang") || "en";
+  applyLanguage(currentLang);
+
+  flagEN.addEventListener("click", () => switchLanguage("tr"));
+  flagTR.addEventListener("click", () => switchLanguage("en"));
+
+  function switchLanguage(lang) {
+    currentLang = lang;
+    localStorage.setItem("lang", lang);
+    applyLanguage(lang);
+  }
+
+  function applyLanguage(lang) {
+    const textNodes = document.querySelectorAll("body *:not(script):not(style)");
+    textNodes.forEach(node => {
+      if (node.childNodes.length === 1 && node.textContent.trim() in translations[lang]) {
+        node.textContent = translations[lang][node.textContent.trim()];
+      }
+    });
+
+    // Aktif bayrak ve glow
+    if(lang === "en") {
+      flagEN.style.display = "inline";
+      flagTR.style.display = "none";
+      flagEN.classList.add("en-active");
+      flagTR.classList.remove("tr-active");
+    } else {
+      flagTR.style.display = "inline";
+      flagEN.style.display = "none";
+      flagTR.classList.add("tr-active");
+      flagEN.classList.remove("en-active");
+    }
+  }
+});
+</script>
+
+
+</body>
+<!-- Footer -->
+<footer class="footer">
+  Baran Designer All Copyrights Reserved© 2025
+</footer>
+</html>
